@@ -1,2 +1,2 @@
-# Veyorafinancialservices
+# Veyora
 Veyora Finance Mobile app 
